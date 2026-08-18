@@ -6,7 +6,7 @@ This project is a homework assignment based on HTML and CSS.
 
 It demonstrates different types of CSS and arranges the content in a 2×2 layout using the HTML `<table>` tag.
 
-## Demo Link :
+## Demo Link : https://thesumitbhalerao.github.io/Internal-Css/
 
 ## 📚 Topics Covered
 
